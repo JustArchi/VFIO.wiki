@@ -12,7 +12,7 @@ When asked if you want to use root account, type **no** in order to create user 
 
 When asked which software you want to install, untick everything, then tick DE you want. You should pick just one of them to avoid conflicts, I suggest either KDE or LXDE, but up to you. Typically you don't want to tick anything else, including "standard system utilities".
 
-# First steps
+# First boot
 
 Type `sudo -i` to get into root account. Prefer to execute root commands directly from root account.
 

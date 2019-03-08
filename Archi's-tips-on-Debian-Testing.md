@@ -1,8 +1,8 @@
 # ISO
 
 Latest Debian Testing URLs (for x64):
-- **[With firmware](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/daily-builds/sid_d-i/arch-latest/amd64/iso-cd/firmware-testing-amd64-netinst.iso)**
 - **[Standard](https://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/iso-cd/debian-testing-amd64-netinst.iso)**
+- **[With firmware](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/daily-builds/sid_d-i/arch-latest/amd64/iso-cd/firmware-testing-amd64-netinst.iso)** (use this one if you can't finish installation e.g. due to missing network drivers)
 
 If you already have Linux, I recommend to burn the ISO on your usb drive using `dd if=/path/to/debian.iso of=/dev/sdX` where `X` is the identifier of your usb drive.
 

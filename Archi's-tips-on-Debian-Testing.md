@@ -30,7 +30,7 @@ deb http://security.debian.org/debian-security stable/updates main contrib non-f
 
 Afterwards, execute:
 
-```
+```sh
 apt-get update
 apt-get dist-upgrade
 apt-get autoremove --purge
@@ -42,7 +42,7 @@ You don't need `dist-upgrade` and `autoremove` on clean system, but we execute i
 
 # Second boot
 
-```
+```sh
 dpkg --add-architecture i386
 apt-get update
 ```
@@ -53,14 +53,14 @@ You may now decide whether to use third-party non-free drivers.
 
 NVIDIA:
 
-```
+```sh
 # More info: https://wiki.debian.org/NvidiaGraphicsDrivers
 apt-get install nvidia-driver
 ```
 
 Radeon:
 
-```
+```sh
 # More info: https://wiki.debian.org/ATIProprietary
 apt-get install fglrx-driver
 ```

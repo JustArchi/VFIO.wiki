@@ -11,3 +11,42 @@ During installation, pick **console expert** mode. Graphical isn't always comple
 When asked if you want to use root account, type **no** in order to create user account and use `sudo`, which is more appropriate for desktop usage.
 
 When asked which software you want to install, untick everything, then tick DE you want. You should pick just one of them to avoid conflicts, I suggest either KDE or LXDE, but up to you. Typically you don't want to tick anything else, including "standard system utilities".
+
+# First steps
+
+Type `sudo -i` to get into root account. Prefer to execute root commands directly from root account.
+
+`nano /etc/apt/sources.list`, ensure that your file looks similar to below and replace `fr` with your country, or delete it altogether:
+
+```
+deb http://ftp.fr.debian.org/debian testing main contrib non-free
+deb http://ftp.fr.debian.org/debian testing-updates main contrib non-free
+deb http://security.debian.org/debian-security testing/updates main contrib non-free
+
+deb http://ftp.fr.debian.org/debian stable main contrib non-free
+deb http://ftp.fr.debian.org/debian stable-updates main contrib non-free
+deb http://security.debian.org/debian-security stable/updates main contrib non-free
+```
+
+Afterwards, execute:
+
+```
+apt-get update
+apt-get dist-upgrade
+apt-get autoremove --purge
+apt-get install firmware-linux
+reboot
+```
+
+You don't need `dist-upgrade` and `autoremove` on clean system, but we execute it to be sure that your OS is up-to-date.
+
+# Second boot
+
+```
+dpkg --add-architecture i386
+apt-get update
+```
+
+This will allow you to install 32-bit software. You can now e.g. `apt-get install steam` to get Steam client.
+
+You may now decide whether to use third-party non-free drivers.

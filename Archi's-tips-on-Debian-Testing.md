@@ -65,4 +65,4 @@ Radeon:
 apt-get install fglrx-driver
 ```
 
-In nvidia case it's obvious that you want `nvidia-driver` since the performance of open-source driver is awful. In radeon case it depends, you may want to use what you already have, or try proprietary for even more performance.
+In nvidia case it's obvious that you want `nvidia-driver` since the performance of open-source driver is awful. In radeon case it depends, you may want to use what you already have, or try proprietary for even more performance. Reboot after installation of the driver.

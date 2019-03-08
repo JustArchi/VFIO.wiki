@@ -35,6 +35,7 @@ apt-get update
 apt-get dist-upgrade
 apt-get autoremove --purge
 apt-get install firmware-linux
+apt-get autoclean # optional
 reboot
 ```
 

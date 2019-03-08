@@ -38,7 +38,7 @@ apt-get install firmware-linux
 reboot
 ```
 
-You don't need `dist-upgrade` and `autoremove` on clean system, but we execute it to be sure that your OS is up-to-date.
+You don't need `dist-upgrade` and `autoremove` on clean system, but we execute it to be sure that your OS is up-to-date. `firmware-linux` package will ensure that proper non-free (if needed) firmware will be used for your hardware.
 
 # Second boot
 

@@ -1,6 +1,6 @@
 # ISO
 
-Latest Debian Testing URLs:
+Latest Debian Testing URLs (for x64):
 - **[With firmware](http://cdimage.debian.org/cdimage/unofficial/non-free/cd-including-firmware/daily-builds/sid_d-i/arch-latest/amd64/iso-cd/firmware-testing-amd64-netinst.iso)**
 - **[Standard](https://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/iso-cd/debian-testing-amd64-netinst.iso)**
 
@@ -50,3 +50,18 @@ apt-get update
 This will allow you to install 32-bit software. You can now e.g. `apt-get install steam` to get Steam client.
 
 You may now decide whether to use third-party non-free drivers.
+
+NVIDIA:
+
+```
+# More info: https://wiki.debian.org/NvidiaGraphicsDrivers
+apt-get install nvidia-driver
+```
+
+Radeon:
+
+```
+# More info: https://wiki.debian.org/ATIProprietary
+apt-get install fglrx-driver
+```
+

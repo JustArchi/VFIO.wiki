@@ -6,7 +6,7 @@ Latest Debian Testing URLs:
 
 If you already have Linux, I recommend to burn the ISO on your usb drive using `dd if=/path/to/debian.iso of=/dev/sdX` where `X` is the identifier of your usb drive.
 
-During installation, pick **console expert** mode. Graphical isn't always complete.
+During installation, pick **console expert** mode. Graphical isn't always complete. You use space for ticking/unticking options, and enter for next page.
 
 When asked if you want to use root account, type **no** in order to create user account and use `sudo`, which is more appropriate for desktop usage.
 
